@@ -1,0 +1,19 @@
+
+KITTI val_selection_cropped EDA Summary
+---------------------------------------
+
+Number of paired samples analyzed: 1000
+
+Ground Truth Depth:
+- Average valid depth percentage: 17.08%
+- Average missing depth percentage: 82.92%
+- Average mean depth: 15.68 meters
+- Average median depth: 11.69 meters
+- Maximum depth observed: 85.77 meters
+
+Velodyne Raw Sparse Depth:
+- Average valid depth percentage: 4.38%
+- Average missing depth percentage: 95.62%
+- Average mean depth: 16.12 meters
+- Average median depth: 12.11 meters
+- Maximum depth observed: 79.73 meters
